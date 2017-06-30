@@ -2,12 +2,12 @@
 
 ## namespace
 
-- The namespace of the class cTextParser is **rstoetter\\cTextParser**.
+- The namespace of the class cTextParser is **rstoetter\\cSQL**.
 
 ## overview
 
 - The library consists of
-  - The class **[cTextParser](rstoetter-cTextParser-cTextParser)** as base class for text oriented parsers
+  - The class **[cSQL](rstoetter-cSQL-cSQL)** as base class for text oriented parsers
 
 _____
 
